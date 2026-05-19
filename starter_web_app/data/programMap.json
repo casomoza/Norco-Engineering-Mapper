@@ -1,0 +1,155 @@
+[
+  {
+    "termId": "Y1_FA",
+    "courses": [
+      {
+        "courseId": "CHE-1A",
+        "category": "Major Core",
+        "sequenceOrder": 1
+      },
+      {
+        "courseId": "ENGL-C1000",
+        "category": "GE",
+        "sequenceOrder": 2
+      },
+      {
+        "courseId": "MAT-1A",
+        "category": "Major Core",
+        "sequenceOrder": 3
+      }
+    ]
+  },
+  {
+    "termId": "Y1_WI",
+    "courses": [
+      {
+        "courseId": "ENGL-1B",
+        "category": "GE",
+        "sequenceOrder": 1
+      },
+      {
+        "courseId": "RCCD_GE_6",
+        "category": "GE_CHOICE",
+        "sequenceOrder": 2,
+        "choiceRef": "RCCD_GE_6"
+      }
+    ]
+  },
+  {
+    "termId": "Y1_SP",
+    "courses": [
+      {
+        "courseId": "CHE-1B",
+        "category": "Major Core",
+        "sequenceOrder": 1
+      },
+      {
+        "courseId": "MAT-1B",
+        "category": "Major Core",
+        "sequenceOrder": 2
+      },
+      {
+        "courseId": "PHY-4A",
+        "category": "Major Core",
+        "sequenceOrder": 3
+      },
+      {
+        "courseId": "PSYC-11",
+        "category": "GE",
+        "sequenceOrder": 4
+      }
+    ]
+  },
+  {
+    "termId": "Y2_SU",
+    "courses": [
+      {
+        "courseId": "ENE-30",
+        "category": "Major Core",
+        "sequenceOrder": 1
+      },
+      {
+        "courseId": "RCCD_GE_3",
+        "category": "GE_CHOICE",
+        "sequenceOrder": 2,
+        "choiceRef": "RCCD_GE_3"
+      }
+    ]
+  },
+  {
+    "termId": "Y2_FA",
+    "courses": [
+      {
+        "courseId": "ENE-35",
+        "category": "Major Core",
+        "sequenceOrder": 1
+      },
+      {
+        "courseId": "MAT-1C",
+        "category": "Major Core",
+        "sequenceOrder": 2
+      },
+      {
+        "courseId": "MAT-70A",
+        "category": "Major Core",
+        "sequenceOrder": 3
+      },
+      {
+        "courseId": "MAT-70B",
+        "category": "Major Core",
+        "sequenceOrder": 4
+      },
+      {
+        "courseId": "PHY-4B",
+        "category": "Major Core",
+        "sequenceOrder": 5
+      }
+    ]
+  },
+  {
+    "termId": "Y2_WI",
+    "courses": [
+      {
+        "courseId": "MAT-2",
+        "category": "Major Core",
+        "sequenceOrder": 1
+      },
+      {
+        "courseId": "RCCD_GE_4",
+        "category": "GE_CHOICE",
+        "sequenceOrder": 2,
+        "choiceRef": "RCCD_GE_4"
+      }
+    ]
+  },
+  {
+    "termId": "Y2_SP",
+    "courses": [
+      {
+        "courseId": "ENE-38",
+        "category": "Major Core",
+        "sequenceOrder": 1
+      },
+      {
+        "courseId": "ENE-48",
+        "category": "Major Core",
+        "sequenceOrder": 2
+      },
+      {
+        "courseId": "ENE-39",
+        "category": "Major Core",
+        "sequenceOrder": 3
+      },
+      {
+        "courseId": "PHY-4C",
+        "category": "Major Core",
+        "sequenceOrder": 4
+      },
+      {
+        "courseId": "MAT-3",
+        "category": "Major Core",
+        "sequenceOrder": 5
+      }
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Program Planner (Starter)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">Program Planner</div>
+    <div id="programMeta" class="meta"></div>
+  </header>
+
+  <main class="container">
+    <section id="status" class="status" aria-live="polite"></section>
+    <section id="map" class="map" aria-label="Term-by-term map"></section>
+
+    <footer class="footer">
+      <p><strong>Note:</strong> Selections are temporary and reset when you refresh the page.</p>
+      <p class="small">Data source: <code>data/bundle.json</code> (generated from Excel).</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

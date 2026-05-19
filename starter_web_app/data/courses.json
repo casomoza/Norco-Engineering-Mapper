@@ -1,0 +1,163 @@
+{
+  "CHE-1A": {
+    "title": "General Chemistry",
+    "units": 5.0,
+    "description": "An exploration of simple chemical systems, their properties, and how they can be investigated and understood in terms of stoichiometry, gas laws, elementary thermodynamics, atomic structure, and bonding. Laboratory techniques in the investigation of chemical systems.",
+    "prereq": "CHE-2A",
+    "is_placeholder": false
+  },
+  "ENGL-C1000": {
+    "title": "Academic Reading and Writing",
+    "units": 4.0,
+    "description": "In this course, students receive instruction in academic reading and writing, including writing processes, effective use of language, analytical thinking, and the foundations of academic research. Integrated reading and writing assignments respond to various rhetorical situations. Students will produce a minimum of 7500 words of writing, inclusive of 5000 words of assessed formal writing and 2500 words of other kinds of instructor-reviewed writing. Classroom instruction integrates writing lab activities.",
+    "prereq": "none",
+    "is_placeholder": false
+  },
+  "MAT-1A": {
+    "title": "Calculus I",
+    "units": 4.0,
+    "description": "Functions, limits, continuity, techniques and applications of differentiation, the Fundamental Theorem of Calculus, and basic integration.",
+    "prereq": "",
+    "is_placeholder": false
+  },
+  "ENGL-1B": {
+    "title": "Critical Thinking and Writing",
+    "units": 4.0,
+    "description": "Students will critically read diverse literary texts in order to compose inquiry-driven writing. Students will write a minimum of 7500 words of assessed writing. Classroom instruction integrates writing lab activities.",
+    "prereq": "ENGL-C1000",
+    "is_placeholder": false
+  },
+  "RCCD_GE_6": {
+    "title": "Ethnic Studies",
+    "units": 3.0,
+    "description": "",
+    "prereq": "",
+    "is_placeholder": true
+  },
+  "CHE-1B": {
+    "title": "General Chemistry II",
+    "units": 5.0,
+    "description": "Continued exploration of the principles of chemistry with emphasis on kinetics, thermodynamics, acid-base theory, equilibrium, and electrochemistry. Special topics from descriptive inorganic chemistry, nuclear chemistry, and introductory organic chemistry. Laboratory techniques in the investigation of chemical systems. Students may not receive credit for both CHE-1B and CHE-1BH.",
+    "prereq": "CHE-1A",
+    "is_placeholder": false
+  },
+  "MAT-1B": {
+    "title": "Calculus II",
+    "units": 4.0,
+    "description": "Techniques of integration, applications of integration, improper integrals, parametric equations, polar coordinates, infinite sequences and series.",
+    "prereq": "MAT-1A",
+    "is_placeholder": false
+  },
+  "PHY-4A": {
+    "title": "Mechanics",
+    "units": 4.0,
+    "description": "Examines vectors, particle kinematics and dynamics, work and power, conservation of energy and momentum, rotation, oscillations and gravitation.",
+    "prereq": "none",
+    "is_placeholder": false
+  },
+  "PSYC-11": {
+    "title": "Psychology of Human Sexuality",
+    "units": 3.0,
+    "description": "Explores empirical findings and theories about topics related to human sexuality and intimate relationships from the areas of clinical, developmental, evolutionary, biological, and social psychology. Examines sexual attitudes, values and behaviors in the context of the student's own moral framework, cultural norms, and contemporary society.",
+    "prereq": "none",
+    "is_placeholder": false
+  },
+  "ENE-30": {
+    "title": "Computer Aided Drafting (CAD)",
+    "units": 3.0,
+    "description": "A two-dimensional computer aided drafting class for drafters. Students will use an AUTOCAD computer drafting system to develop \"computer drawn\" drawings, which are typical to the various fields of drafting",
+    "prereq": "none",
+    "is_placeholder": false
+  },
+  "RCCD_GE_3": {
+    "title": "Arts & Humanities",
+    "units": 3.0,
+    "description": "",
+    "prereq": "none",
+    "is_placeholder": true
+  },
+  "ENE-35": {
+    "title": "Statics",
+    "units": 3.0,
+    "description": "A study of force and equilibrium problems; free body diagram techniques, friction problems, second moments and moments of interia, and their application to engineering. Algebraic, vector and classical, and graphical methods of calculation.",
+    "prereq": "",
+    "is_placeholder": false
+  },
+  "MAT-1C": {
+    "title": "Calculus II",
+    "units": 4.0,
+    "description": "Vectors in a plane and in space, vector functions, calculus on functions of multiple variables, partial derivatives, multiple integrals, line and surface integrals, Green's theorem, Stokes' theorem, Divergence theorem, and elementary applications to the physical and life sciences.",
+    "prereq": "MAT-1A",
+    "is_placeholder": false
+  },
+  "MAT-70A": {
+    "title": "Foundations for Data Science",
+    "units": 4.0,
+    "description": "Basic programming and statistical concepts. Includes programming for data cleansing, manipulation, visualization, and statistical computation for intelligence gathering. Students will apply common built-in language functions for analysis of real-world datasets, including global and local economic data, commercial business, document collections, and social networks. Also delves into machine learning and data driven decision-making using statistical concepts like hypothesis testing, confidence intervals via bootstrapping, regression and inference for regression, and predictive modeling. Students will also learn about social issues surrounding data privacy and ownership.",
+    "prereq": "",
+    "is_placeholder": false
+  },
+  "MAT-70B": {
+    "title": "Statistics for Engineers",
+    "units": 4.0,
+    "description": "An introduction to descriptive and inferential statistics, emphasizing the combined use of mathematics and programming for Data Science applications. A hands-on experience with data analysis using modern statistical software, including the interpretation of statistical findings. Topics include numerical and graphical summarization of central tendency and spread, probability, normal, binomial, and Poisson distributions. This course also addresses sampling distributions, t-distribution, the chi-squared distribution, estimation, hypothesis testing, Analysis of Variance, linear and multiple regression, and non-parametric tests. Students will work with big data and complete a research project employing simple statistical inference and advanced modeling techniques.",
+    "prereq": "",
+    "is_placeholder": false
+  },
+  "PHY-4B": {
+    "title": "Electricity and Magnetism",
+    "units": 4.0,
+    "description": "Study of electric fields, voltage, current, magnetic fields, electromagnetic induction, alternating currents and electromagnetic waves.",
+    "prereq": "Physics-4A",
+    "is_placeholder": false
+  },
+  "MAT-2": {
+    "title": "Differential Equations",
+    "units": 4.0,
+    "description": "This is a course in differential equations including both quantitative and qualitative methods as well as applications from a variety of disciplines. Introduces the theoretical aspects of differential equations, including establishing when solution(s) exists, and techniques for obtaining solutions, including linear first and second order differential equations, series solutions, Laplace transforms, linear systems, and elementary applications to the physical and biological sciences.",
+    "prereq": "MAT-1B",
+    "is_placeholder": false
+  },
+  "RCCD_GE_4": {
+    "title": "Social & Behavioral Sciences",
+    "units": 3.0,
+    "description": "",
+    "prereq": "",
+    "is_placeholder": true
+  },
+  "ENE-38": {
+    "title": "Introduction to Programming Concepts and Methodologies for Engineering",
+    "units": 4.0,
+    "description": "Introduces the basics of software development using a high level language utilizing programming and the interface of software with the physical world (e.g., the use of sensors).",
+    "prereq": "",
+    "is_placeholder": false
+  },
+  "ENE-48": {
+    "title": "Programming and Problem-Solving in MATLAB",
+    "units": 4.0,
+    "description": "Using MATLAB to analyze and solve problems relevant to science and engineering. Introduces the fundamentals of procedural and object-oriented programming, numerical analysis, and data structures. Content is drawn from practical applications in engineering, physics, and mathematics.",
+    "prereq": "",
+    "is_placeholder": false
+  },
+  "ENE-39": {
+    "title": "Engineering Circuit Analysis",
+    "units": 4.0,
+    "description": "An introduction to the analysis of electrical circuits. Use of analytical techniques based on the application of circuit laws and network theorems. Analysis of DC and AC circuits containing resistors, capacitors, inductors, dependent sources, operational amplifiers, and/or switches. Natural and forced responses of first and second order RLC circuits; the use of phasors; AC power calculations; power transfer; and energy concepts.",
+    "prereq": "",
+    "is_placeholder": false
+  },
+  "PHY-4C": {
+    "title": "Heat, Light and Waves",
+    "units": 4.0,
+    "description": "Examines fluid mechanics; temperature, heat transfer, thermal properties of matter, laws of thermodynamics; oscillations and waves; reflection, refraction, lenses and mirrors, interference, and diffraction; introduction to special relativity and modern physics.",
+    "prereq": "Physics-4A",
+    "is_placeholder": false
+  },
+  "MAT-3": {
+    "title": "Linear Algebra",
+    "units": 4.0,
+    "description": "Examines elementary vector space concepts and geometric interpretations and develops the techniques and theory to solve and classify systems of linear equations. Solution techniques include Gaussian and Gauss-Jordan elimination, Cramer's rule and inverse matrices. Investigates the properties of vectors in two, three and finite dimensions, leading to the notion of an abstract vector space. Vector space and matrix theory are presented including topics such as determinants, linear independence, bases and dimension of a vector space, linear transformations and their matrix representations, inner products, norms, orthogonality, eigenvalues, eigenvectors, and eigenspaces. Selected applications of linear algebra are included.",
+    "prereq": "",
+    "is_placeholder": false
+  }
+}

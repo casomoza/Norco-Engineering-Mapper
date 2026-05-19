@@ -1,0 +1,505 @@
+{
+  "RCCD_GE_3": {
+    "choiceKey": "RCCD_GE_3",
+    "label": "Arts & Humanities (Choose 1)",
+    "available": [],
+    "unavailable": [
+      {
+        "label": "10/10H"
+      },
+      {
+        "label": "19/19H"
+      },
+      {
+        "label": "2/2H"
+      },
+      {
+        "label": "5/5H"
+      },
+      {
+        "label": "89/89H"
+      },
+      {
+        "label": "Architecture 36"
+      },
+      {
+        "label": "Art 6"
+      },
+      {
+        "label": "Art 6H"
+      },
+      {
+        "label": "Art History 1"
+      },
+      {
+        "label": "Art History 10"
+      },
+      {
+        "label": "Art History 12"
+      },
+      {
+        "label": "Art History 13"
+      },
+      {
+        "label": "Art History 14"
+      },
+      {
+        "label": "Art History 1H"
+      },
+      {
+        "label": "Art History 2"
+      },
+      {
+        "label": "Art History 2H"
+      },
+      {
+        "label": "Art History 3"
+      },
+      {
+        "label": "Art History 4"
+      },
+      {
+        "label": "Art History 5"
+      },
+      {
+        "label": "Art History 6"
+      },
+      {
+        "label": "Art History 6H"
+      },
+      {
+        "label": "Art History 7"
+      },
+      {
+        "label": "Art History 8"
+      },
+      {
+        "label": "Art History 9"
+      },
+      {
+        "label": "Chinese 11"
+      },
+      {
+        "label": "Communication Studies 12"
+      },
+      {
+        "label": "Communication Studies 14"
+      },
+      {
+        "label": "Communication Studies 15"
+      },
+      {
+        "label": "Communication Studies 16"
+      },
+      {
+        "label": "Communication Studies 18"
+      },
+      {
+        "label": "Communication Studies 20"
+      },
+      {
+        "label": "Communication Studies 23"
+      },
+      {
+        "label": "Communication Studies 24"
+      },
+      {
+        "label": "Communication Studies 25"
+      },
+      {
+        "label": "Communication Studies 30"
+      },
+      {
+        "label": "Communication Studies 35"
+      },
+      {
+        "label": "Communication Studies 40"
+      },
+      {
+        "label": "Communication Studies 41"
+      },
+      {
+        "label": "Communication Studies 44"
+      },
+      {
+        "label": "Communication Studies 45"
+      },
+      {
+        "label": "Communication Studies 48"
+      },
+      {
+        "label": "Communication Studies 7"
+      },
+      {
+        "label": "Communication Studies 8"
+      },
+      {
+        "label": "Communication Studies 9"
+      },
+      {
+        "label": "Dance 6/6H English 6"
+      },
+      {
+        "label": "French 1"
+      },
+      {
+        "label": "French 11"
+      },
+      {
+        "label": "French 2"
+      },
+      {
+        "label": "French 3"
+      },
+      {
+        "label": "French 8"
+      },
+      {
+        "label": "Game Development 2"
+      },
+      {
+        "label": "History 1"
+      },
+      {
+        "label": "Humanities 11"
+      },
+      {
+        "label": "Humanities 16"
+      },
+      {
+        "label": "Humanities 18"
+      },
+      {
+        "label": "Humanities 23"
+      },
+      {
+        "label": "Humanities 35"
+      },
+      {
+        "label": "Humanities 4"
+      },
+      {
+        "label": "Humanities 4H"
+      },
+      {
+        "label": "Humanities 8"
+      },
+      {
+        "label": "Humanities 9"
+      },
+      {
+        "label": "Music 23"
+      },
+      {
+        "label": "Music 25"
+      },
+      {
+        "label": "Music 3"
+      },
+      {
+        "label": "Philosophy 10"
+      },
+      {
+        "label": "Philosophy 10H"
+      },
+      {
+        "label": "Philosophy 12"
+      },
+      {
+        "label": "Philosophy 19"
+      },
+      {
+        "label": "Philosophy 22"
+      },
+      {
+        "label": "Philosophy 33"
+      },
+      {
+        "label": "Philosophy 34"
+      },
+      {
+        "label": "Philosophy 35"
+      },
+      {
+        "label": "Philosophy 36"
+      },
+      {
+        "label": "Spanish 11"
+      },
+      {
+        "label": "Spanish 12"
+      },
+      {
+        "label": "Spanish 2"
+      },
+      {
+        "label": "Spanish 2H"
+      },
+      {
+        "label": "Spanish 3"
+      },
+      {
+        "label": "Spanish 4"
+      },
+      {
+        "label": "Spanish 8"
+      },
+      {
+        "label": "Theater Arts 29"
+      },
+      {
+        "label": "Theater Arts 3"
+      },
+      {
+        "label": "Theater Arts 9"
+      }
+    ],
+    "previewCount": 5,
+    "unavailableSort": "alpha_within_area",
+    "counselingMessage": "Not yet available in this planner. Please check with Counseling to confirm approved options and build your education plan."
+  },
+  "RCCD_GE_4": {
+    "choiceKey": "RCCD_GE_4",
+    "label": "Social & Behavioral Sciences (Choose 1)",
+    "available": [
+      {
+        "courseId": "PSYC-11",
+        "label": "PSYC-11 — Psychology of Human Sexuality"
+      }
+    ],
+    "unavailable": [
+      {
+        "label": "10/10H"
+      },
+      {
+        "label": "2/2H"
+      },
+      {
+        "label": "27 Geography 2"
+      },
+      {
+        "label": "35/35H"
+      },
+      {
+        "label": "4/4H"
+      },
+      {
+        "label": "6/6H"
+      },
+      {
+        "label": "7/7H"
+      },
+      {
+        "label": "8/8H"
+      },
+      {
+        "label": "Administration of Justice 1"
+      },
+      {
+        "label": "Administration of Justice 3"
+      },
+      {
+        "label": "Administration of Justice 9"
+      },
+      {
+        "label": "Administration of Justice 9H"
+      },
+      {
+        "label": "Anthropology 2"
+      },
+      {
+        "label": "Anthropology 2H"
+      },
+      {
+        "label": "Anthropology 3"
+      },
+      {
+        "label": "Anthropology 4"
+      },
+      {
+        "label": "Anthropology 5"
+      },
+      {
+        "label": "Anthropology 6"
+      },
+      {
+        "label": "Anthropology 7"
+      },
+      {
+        "label": "Anthropology 8"
+      },
+      {
+        "label": "Communication Studies 12"
+      },
+      {
+        "label": "Communication Studies 13"
+      },
+      {
+        "label": "Communication Studies 20"
+      },
+      {
+        "label": "Early Childhood Education 20"
+      },
+      {
+        "label": "Economics 4"
+      },
+      {
+        "label": "Ethnic Studies 14"
+      },
+      {
+        "label": "Ethnic Studies 2"
+      },
+      {
+        "label": "Ethnic Studies 21"
+      },
+      {
+        "label": "Ethnic Studies 23"
+      },
+      {
+        "label": "Ethnic Studies 3"
+      },
+      {
+        "label": "Ethnic Studies 4"
+      },
+      {
+        "label": "Ethnic Studies 6"
+      },
+      {
+        "label": "History 1"
+      },
+      {
+        "label": "History 14"
+      },
+      {
+        "label": "History 25"
+      },
+      {
+        "label": "History 26"
+      },
+      {
+        "label": "History 31"
+      },
+      {
+        "label": "History 34"
+      },
+      {
+        "label": "Political Science 1"
+      },
+      {
+        "label": "Political Science 11"
+      },
+      {
+        "label": "Political Science 13"
+      },
+      {
+        "label": "Political Science 1H"
+      },
+      {
+        "label": "Political Science 20"
+      },
+      {
+        "label": "Political Science 21"
+      },
+      {
+        "label": "Political Science 22"
+      },
+      {
+        "label": "Political Science 23"
+      },
+      {
+        "label": "Political Science 5"
+      },
+      {
+        "label": "Psychology 1"
+      },
+      {
+        "label": "Psychology 1H"
+      },
+      {
+        "label": "Psychology 33"
+      },
+      {
+        "label": "Psychology 50"
+      },
+      {
+        "label": "Psychology 8"
+      },
+      {
+        "label": "Psychology 9"
+      },
+      {
+        "label": "Sociology 1"
+      },
+      {
+        "label": "Sociology 12"
+      },
+      {
+        "label": "Sociology 15"
+      },
+      {
+        "label": "Sociology 1H"
+      },
+      {
+        "label": "Sociology 2"
+      },
+      {
+        "label": "Sociology 20"
+      },
+      {
+        "label": "Sociology 3"
+      },
+      {
+        "label": "Sociology 50"
+      }
+    ],
+    "previewCount": 5,
+    "unavailableSort": "alpha_within_area",
+    "counselingMessage": "Not yet available in this planner. Please check with Counseling to confirm approved options and build your education plan."
+  },
+  "RCCD_GE_6": {
+    "choiceKey": "RCCD_GE_6",
+    "label": "Ethnic Studies (Choose 1)",
+    "available": [],
+    "unavailable": [
+      {
+        "label": "Ethnic Studies 1"
+      },
+      {
+        "label": "Ethnic Studies 14"
+      },
+      {
+        "label": "Ethnic Studies 21"
+      },
+      {
+        "label": "Ethnic Studies 23"
+      },
+      {
+        "label": "Ethnic Studies 3"
+      },
+      {
+        "label": "Ethnic Studies 7"
+      },
+      {
+        "label": "Ethnic Studies 8"
+      },
+      {
+        "label": "History 14"
+      },
+      {
+        "label": "History 15"
+      },
+      {
+        "label": "History 44"
+      },
+      {
+        "label": "Political Science 21"
+      },
+      {
+        "label": "Political Science 23"
+      }
+    ],
+    "previewCount": 5,
+    "unavailableSort": "alpha_within_area",
+    "counselingMessage": "Not yet available in this planner. Please check with Counseling to confirm approved options and build your education plan."
+  }
+}

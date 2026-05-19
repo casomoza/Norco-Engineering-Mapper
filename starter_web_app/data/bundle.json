@@ -1,0 +1,892 @@
+{
+  "program": {
+    "programId": "mechanical_engineering_ucr_25_26",
+    "programName": "Mechanical Engineering (UCR)",
+    "catalogYear": "2025-2026",
+    "startTerm": "Fall",
+    "termModel": "SEM16_SHORT6",
+    "totalUnits": 79.0,
+    "description": "Prepares students for transfer to Mechincal Engineering at UC Riverside"
+  },
+  "terms": [
+    {
+      "termId": "Y1_FA",
+      "termLabel": "Fall (Year 1)",
+      "termOrder": 1,
+      "termType": "Fall",
+      "durationWeeks": 16,
+      "yearNumber": 1
+    },
+    {
+      "termId": "Y1_WI",
+      "termLabel": "Winter (Year 1)",
+      "termOrder": 2,
+      "termType": "Winter",
+      "durationWeeks": 6,
+      "yearNumber": 1
+    },
+    {
+      "termId": "Y1_SP",
+      "termLabel": "Spring (Year 1)",
+      "termOrder": 3,
+      "termType": "Spring",
+      "durationWeeks": 16,
+      "yearNumber": 1
+    },
+    {
+      "termId": "Y2_SU",
+      "termLabel": "Summer (Year 2)",
+      "termOrder": 4,
+      "termType": "Summer",
+      "durationWeeks": 6,
+      "yearNumber": 2
+    },
+    {
+      "termId": "Y2_FA",
+      "termLabel": "Fall (Year 2)",
+      "termOrder": 5,
+      "termType": "Fall",
+      "durationWeeks": 16,
+      "yearNumber": 2
+    },
+    {
+      "termId": "Y2_WI",
+      "termLabel": "Winter (Year 2)",
+      "termOrder": 6,
+      "termType": "Winter",
+      "durationWeeks": 6,
+      "yearNumber": 2
+    },
+    {
+      "termId": "Y2_SP",
+      "termLabel": "Spring (Year 2)",
+      "termOrder": 7,
+      "termType": "Spring",
+      "durationWeeks": 16,
+      "yearNumber": 2
+    }
+  ],
+  "programMap": [
+    {
+      "termId": "Y1_FA",
+      "courses": [
+        {
+          "courseId": "CHE-1A",
+          "category": "Major Core",
+          "sequenceOrder": 1
+        },
+        {
+          "courseId": "ENGL-C1000",
+          "category": "GE",
+          "sequenceOrder": 2
+        },
+        {
+          "courseId": "MAT-1A",
+          "category": "Major Core",
+          "sequenceOrder": 3
+        }
+      ]
+    },
+    {
+      "termId": "Y1_WI",
+      "courses": [
+        {
+          "courseId": "ENGL-1B",
+          "category": "GE",
+          "sequenceOrder": 1
+        },
+        {
+          "courseId": "RCCD_GE_6",
+          "category": "GE_CHOICE",
+          "sequenceOrder": 2,
+          "choiceRef": "RCCD_GE_6"
+        }
+      ]
+    },
+    {
+      "termId": "Y1_SP",
+      "courses": [
+        {
+          "courseId": "CHE-1B",
+          "category": "Major Core",
+          "sequenceOrder": 1
+        },
+        {
+          "courseId": "MAT-1B",
+          "category": "Major Core",
+          "sequenceOrder": 2
+        },
+        {
+          "courseId": "PHY-4A",
+          "category": "Major Core",
+          "sequenceOrder": 3
+        },
+        {
+          "courseId": "PSYC-11",
+          "category": "GE",
+          "sequenceOrder": 4
+        }
+      ]
+    },
+    {
+      "termId": "Y2_SU",
+      "courses": [
+        {
+          "courseId": "ENE-30",
+          "category": "Major Core",
+          "sequenceOrder": 1
+        },
+        {
+          "courseId": "RCCD_GE_3",
+          "category": "GE_CHOICE",
+          "sequenceOrder": 2,
+          "choiceRef": "RCCD_GE_3"
+        }
+      ]
+    },
+    {
+      "termId": "Y2_FA",
+      "courses": [
+        {
+          "courseId": "ENE-35",
+          "category": "Major Core",
+          "sequenceOrder": 1
+        },
+        {
+          "courseId": "MAT-1C",
+          "category": "Major Core",
+          "sequenceOrder": 2
+        },
+        {
+          "courseId": "MAT-70A",
+          "category": "Major Core",
+          "sequenceOrder": 3
+        },
+        {
+          "courseId": "MAT-70B",
+          "category": "Major Core",
+          "sequenceOrder": 4
+        },
+        {
+          "courseId": "PHY-4B",
+          "category": "Major Core",
+          "sequenceOrder": 5
+        }
+      ]
+    },
+    {
+      "termId": "Y2_WI",
+      "courses": [
+        {
+          "courseId": "MAT-2",
+          "category": "Major Core",
+          "sequenceOrder": 1
+        },
+        {
+          "courseId": "RCCD_GE_4",
+          "category": "GE_CHOICE",
+          "sequenceOrder": 2,
+          "choiceRef": "RCCD_GE_4"
+        }
+      ]
+    },
+    {
+      "termId": "Y2_SP",
+      "courses": [
+        {
+          "courseId": "ENE-38",
+          "category": "Major Core",
+          "sequenceOrder": 1
+        },
+        {
+          "courseId": "ENE-48",
+          "category": "Major Core",
+          "sequenceOrder": 2
+        },
+        {
+          "courseId": "ENE-39",
+          "category": "Major Core",
+          "sequenceOrder": 3
+        },
+        {
+          "courseId": "PHY-4C",
+          "category": "Major Core",
+          "sequenceOrder": 4
+        },
+        {
+          "courseId": "MAT-3",
+          "category": "Major Core",
+          "sequenceOrder": 5
+        }
+      ]
+    }
+  ],
+  "courses": {
+    "CHE-1A": {
+      "title": "General Chemistry",
+      "units": 5.0,
+      "description": "An exploration of simple chemical systems, their properties, and how they can be investigated and understood in terms of stoichiometry, gas laws, elementary thermodynamics, atomic structure, and bonding. Laboratory techniques in the investigation of chemical systems.",
+      "prereq": "CHE-2A",
+      "is_placeholder": false
+    },
+    "ENGL-C1000": {
+      "title": "Academic Reading and Writing",
+      "units": 4.0,
+      "description": "In this course, students receive instruction in academic reading and writing, including writing processes, effective use of language, analytical thinking, and the foundations of academic research. Integrated reading and writing assignments respond to various rhetorical situations. Students will produce a minimum of 7500 words of writing, inclusive of 5000 words of assessed formal writing and 2500 words of other kinds of instructor-reviewed writing. Classroom instruction integrates writing lab activities.",
+      "prereq": "none",
+      "is_placeholder": false
+    },
+    "MAT-1A": {
+      "title": "Calculus I",
+      "units": 4.0,
+      "description": "Functions, limits, continuity, techniques and applications of differentiation, the Fundamental Theorem of Calculus, and basic integration.",
+      "prereq": "",
+      "is_placeholder": false
+    },
+    "ENGL-1B": {
+      "title": "Critical Thinking and Writing",
+      "units": 4.0,
+      "description": "Students will critically read diverse literary texts in order to compose inquiry-driven writing. Students will write a minimum of 7500 words of assessed writing. Classroom instruction integrates writing lab activities.",
+      "prereq": "ENGL-C1000",
+      "is_placeholder": false
+    },
+    "RCCD_GE_6": {
+      "title": "Ethnic Studies",
+      "units": 3.0,
+      "description": "",
+      "prereq": "",
+      "is_placeholder": true
+    },
+    "CHE-1B": {
+      "title": "General Chemistry II",
+      "units": 5.0,
+      "description": "Continued exploration of the principles of chemistry with emphasis on kinetics, thermodynamics, acid-base theory, equilibrium, and electrochemistry. Special topics from descriptive inorganic chemistry, nuclear chemistry, and introductory organic chemistry. Laboratory techniques in the investigation of chemical systems. Students may not receive credit for both CHE-1B and CHE-1BH.",
+      "prereq": "CHE-1A",
+      "is_placeholder": false
+    },
+    "MAT-1B": {
+      "title": "Calculus II",
+      "units": 4.0,
+      "description": "Techniques of integration, applications of integration, improper integrals, parametric equations, polar coordinates, infinite sequences and series.",
+      "prereq": "MAT-1A",
+      "is_placeholder": false
+    },
+    "PHY-4A": {
+      "title": "Mechanics",
+      "units": 4.0,
+      "description": "Examines vectors, particle kinematics and dynamics, work and power, conservation of energy and momentum, rotation, oscillations and gravitation.",
+      "prereq": "none",
+      "is_placeholder": false
+    },
+    "PSYC-11": {
+      "title": "Psychology of Human Sexuality",
+      "units": 3.0,
+      "description": "Explores empirical findings and theories about topics related to human sexuality and intimate relationships from the areas of clinical, developmental, evolutionary, biological, and social psychology. Examines sexual attitudes, values and behaviors in the context of the student's own moral framework, cultural norms, and contemporary society.",
+      "prereq": "none",
+      "is_placeholder": false
+    },
+    "ENE-30": {
+      "title": "Computer Aided Drafting (CAD)",
+      "units": 3.0,
+      "description": "A two-dimensional computer aided drafting class for drafters. Students will use an AUTOCAD computer drafting system to develop \"computer drawn\" drawings, which are typical to the various fields of drafting",
+      "prereq": "none",
+      "is_placeholder": false
+    },
+    "RCCD_GE_3": {
+      "title": "Arts & Humanities",
+      "units": 3.0,
+      "description": "",
+      "prereq": "none",
+      "is_placeholder": true
+    },
+    "ENE-35": {
+      "title": "Statics",
+      "units": 3.0,
+      "description": "A study of force and equilibrium problems; free body diagram techniques, friction problems, second moments and moments of interia, and their application to engineering. Algebraic, vector and classical, and graphical methods of calculation.",
+      "prereq": "",
+      "is_placeholder": false
+    },
+    "MAT-1C": {
+      "title": "Calculus II",
+      "units": 4.0,
+      "description": "Vectors in a plane and in space, vector functions, calculus on functions of multiple variables, partial derivatives, multiple integrals, line and surface integrals, Green's theorem, Stokes' theorem, Divergence theorem, and elementary applications to the physical and life sciences.",
+      "prereq": "MAT-1A",
+      "is_placeholder": false
+    },
+    "MAT-70A": {
+      "title": "Foundations for Data Science",
+      "units": 4.0,
+      "description": "Basic programming and statistical concepts. Includes programming for data cleansing, manipulation, visualization, and statistical computation for intelligence gathering. Students will apply common built-in language functions for analysis of real-world datasets, including global and local economic data, commercial business, document collections, and social networks. Also delves into machine learning and data driven decision-making using statistical concepts like hypothesis testing, confidence intervals via bootstrapping, regression and inference for regression, and predictive modeling. Students will also learn about social issues surrounding data privacy and ownership.",
+      "prereq": "",
+      "is_placeholder": false
+    },
+    "MAT-70B": {
+      "title": "Statistics for Engineers",
+      "units": 4.0,
+      "description": "An introduction to descriptive and inferential statistics, emphasizing the combined use of mathematics and programming for Data Science applications. A hands-on experience with data analysis using modern statistical software, including the interpretation of statistical findings. Topics include numerical and graphical summarization of central tendency and spread, probability, normal, binomial, and Poisson distributions. This course also addresses sampling distributions, t-distribution, the chi-squared distribution, estimation, hypothesis testing, Analysis of Variance, linear and multiple regression, and non-parametric tests. Students will work with big data and complete a research project employing simple statistical inference and advanced modeling techniques.",
+      "prereq": "",
+      "is_placeholder": false
+    },
+    "PHY-4B": {
+      "title": "Electricity and Magnetism",
+      "units": 4.0,
+      "description": "Study of electric fields, voltage, current, magnetic fields, electromagnetic induction, alternating currents and electromagnetic waves.",
+      "prereq": "Physics-4A",
+      "is_placeholder": false
+    },
+    "MAT-2": {
+      "title": "Differential Equations",
+      "units": 4.0,
+      "description": "This is a course in differential equations including both quantitative and qualitative methods as well as applications from a variety of disciplines. Introduces the theoretical aspects of differential equations, including establishing when solution(s) exists, and techniques for obtaining solutions, including linear first and second order differential equations, series solutions, Laplace transforms, linear systems, and elementary applications to the physical and biological sciences.",
+      "prereq": "MAT-1B",
+      "is_placeholder": false
+    },
+    "RCCD_GE_4": {
+      "title": "Social & Behavioral Sciences",
+      "units": 3.0,
+      "description": "",
+      "prereq": "",
+      "is_placeholder": true
+    },
+    "ENE-38": {
+      "title": "Introduction to Programming Concepts and Methodologies for Engineering",
+      "units": 4.0,
+      "description": "Introduces the basics of software development using a high level language utilizing programming and the interface of software with the physical world (e.g., the use of sensors).",
+      "prereq": "",
+      "is_placeholder": false
+    },
+    "ENE-48": {
+      "title": "Programming and Problem-Solving in MATLAB",
+      "units": 4.0,
+      "description": "Using MATLAB to analyze and solve problems relevant to science and engineering. Introduces the fundamentals of procedural and object-oriented programming, numerical analysis, and data structures. Content is drawn from practical applications in engineering, physics, and mathematics.",
+      "prereq": "",
+      "is_placeholder": false
+    },
+    "ENE-39": {
+      "title": "Engineering Circuit Analysis",
+      "units": 4.0,
+      "description": "An introduction to the analysis of electrical circuits. Use of analytical techniques based on the application of circuit laws and network theorems. Analysis of DC and AC circuits containing resistors, capacitors, inductors, dependent sources, operational amplifiers, and/or switches. Natural and forced responses of first and second order RLC circuits; the use of phasors; AC power calculations; power transfer; and energy concepts.",
+      "prereq": "",
+      "is_placeholder": false
+    },
+    "PHY-4C": {
+      "title": "Heat, Light and Waves",
+      "units": 4.0,
+      "description": "Examines fluid mechanics; temperature, heat transfer, thermal properties of matter, laws of thermodynamics; oscillations and waves; reflection, refraction, lenses and mirrors, interference, and diffraction; introduction to special relativity and modern physics.",
+      "prereq": "Physics-4A",
+      "is_placeholder": false
+    },
+    "MAT-3": {
+      "title": "Linear Algebra",
+      "units": 4.0,
+      "description": "Examines elementary vector space concepts and geometric interpretations and develops the techniques and theory to solve and classify systems of linear equations. Solution techniques include Gaussian and Gauss-Jordan elimination, Cramer's rule and inverse matrices. Investigates the properties of vectors in two, three and finite dimensions, leading to the notion of an abstract vector space. Vector space and matrix theory are presented including topics such as determinants, linear independence, bases and dimension of a vector space, linear transformations and their matrix representations, inner products, norms, orthogonality, eigenvalues, eigenvectors, and eigenspaces. Selected applications of linear algebra are included.",
+      "prereq": "",
+      "is_placeholder": false
+    }
+  },
+  "geChoices": {
+    "RCCD_GE_3": {
+      "choiceKey": "RCCD_GE_3",
+      "label": "Arts & Humanities (Choose 1)",
+      "available": [],
+      "unavailable": [
+        {
+          "label": "10/10H"
+        },
+        {
+          "label": "19/19H"
+        },
+        {
+          "label": "2/2H"
+        },
+        {
+          "label": "5/5H"
+        },
+        {
+          "label": "89/89H"
+        },
+        {
+          "label": "Architecture 36"
+        },
+        {
+          "label": "Art 6"
+        },
+        {
+          "label": "Art 6H"
+        },
+        {
+          "label": "Art History 1"
+        },
+        {
+          "label": "Art History 10"
+        },
+        {
+          "label": "Art History 12"
+        },
+        {
+          "label": "Art History 13"
+        },
+        {
+          "label": "Art History 14"
+        },
+        {
+          "label": "Art History 1H"
+        },
+        {
+          "label": "Art History 2"
+        },
+        {
+          "label": "Art History 2H"
+        },
+        {
+          "label": "Art History 3"
+        },
+        {
+          "label": "Art History 4"
+        },
+        {
+          "label": "Art History 5"
+        },
+        {
+          "label": "Art History 6"
+        },
+        {
+          "label": "Art History 6H"
+        },
+        {
+          "label": "Art History 7"
+        },
+        {
+          "label": "Art History 8"
+        },
+        {
+          "label": "Art History 9"
+        },
+        {
+          "label": "Chinese 11"
+        },
+        {
+          "label": "Communication Studies 12"
+        },
+        {
+          "label": "Communication Studies 14"
+        },
+        {
+          "label": "Communication Studies 15"
+        },
+        {
+          "label": "Communication Studies 16"
+        },
+        {
+          "label": "Communication Studies 18"
+        },
+        {
+          "label": "Communication Studies 20"
+        },
+        {
+          "label": "Communication Studies 23"
+        },
+        {
+          "label": "Communication Studies 24"
+        },
+        {
+          "label": "Communication Studies 25"
+        },
+        {
+          "label": "Communication Studies 30"
+        },
+        {
+          "label": "Communication Studies 35"
+        },
+        {
+          "label": "Communication Studies 40"
+        },
+        {
+          "label": "Communication Studies 41"
+        },
+        {
+          "label": "Communication Studies 44"
+        },
+        {
+          "label": "Communication Studies 45"
+        },
+        {
+          "label": "Communication Studies 48"
+        },
+        {
+          "label": "Communication Studies 7"
+        },
+        {
+          "label": "Communication Studies 8"
+        },
+        {
+          "label": "Communication Studies 9"
+        },
+        {
+          "label": "Dance 6/6H English 6"
+        },
+        {
+          "label": "French 1"
+        },
+        {
+          "label": "French 11"
+        },
+        {
+          "label": "French 2"
+        },
+        {
+          "label": "French 3"
+        },
+        {
+          "label": "French 8"
+        },
+        {
+          "label": "Game Development 2"
+        },
+        {
+          "label": "History 1"
+        },
+        {
+          "label": "Humanities 11"
+        },
+        {
+          "label": "Humanities 16"
+        },
+        {
+          "label": "Humanities 18"
+        },
+        {
+          "label": "Humanities 23"
+        },
+        {
+          "label": "Humanities 35"
+        },
+        {
+          "label": "Humanities 4"
+        },
+        {
+          "label": "Humanities 4H"
+        },
+        {
+          "label": "Humanities 8"
+        },
+        {
+          "label": "Humanities 9"
+        },
+        {
+          "label": "Music 23"
+        },
+        {
+          "label": "Music 25"
+        },
+        {
+          "label": "Music 3"
+        },
+        {
+          "label": "Philosophy 10"
+        },
+        {
+          "label": "Philosophy 10H"
+        },
+        {
+          "label": "Philosophy 12"
+        },
+        {
+          "label": "Philosophy 19"
+        },
+        {
+          "label": "Philosophy 22"
+        },
+        {
+          "label": "Philosophy 33"
+        },
+        {
+          "label": "Philosophy 34"
+        },
+        {
+          "label": "Philosophy 35"
+        },
+        {
+          "label": "Philosophy 36"
+        },
+        {
+          "label": "Spanish 11"
+        },
+        {
+          "label": "Spanish 12"
+        },
+        {
+          "label": "Spanish 2"
+        },
+        {
+          "label": "Spanish 2H"
+        },
+        {
+          "label": "Spanish 3"
+        },
+        {
+          "label": "Spanish 4"
+        },
+        {
+          "label": "Spanish 8"
+        },
+        {
+          "label": "Theater Arts 29"
+        },
+        {
+          "label": "Theater Arts 3"
+        },
+        {
+          "label": "Theater Arts 9"
+        }
+      ],
+      "previewCount": 5,
+      "unavailableSort": "alpha_within_area",
+      "counselingMessage": "Not yet available in this planner. Please check with Counseling to confirm approved options and build your education plan."
+    },
+    "RCCD_GE_4": {
+      "choiceKey": "RCCD_GE_4",
+      "label": "Social & Behavioral Sciences (Choose 1)",
+      "available": [
+        {
+          "courseId": "PSYC-11",
+          "label": "PSYC-11 — Psychology of Human Sexuality"
+        }
+      ],
+      "unavailable": [
+        {
+          "label": "10/10H"
+        },
+        {
+          "label": "2/2H"
+        },
+        {
+          "label": "27 Geography 2"
+        },
+        {
+          "label": "35/35H"
+        },
+        {
+          "label": "4/4H"
+        },
+        {
+          "label": "6/6H"
+        },
+        {
+          "label": "7/7H"
+        },
+        {
+          "label": "8/8H"
+        },
+        {
+          "label": "Administration of Justice 1"
+        },
+        {
+          "label": "Administration of Justice 3"
+        },
+        {
+          "label": "Administration of Justice 9"
+        },
+        {
+          "label": "Administration of Justice 9H"
+        },
+        {
+          "label": "Anthropology 2"
+        },
+        {
+          "label": "Anthropology 2H"
+        },
+        {
+          "label": "Anthropology 3"
+        },
+        {
+          "label": "Anthropology 4"
+        },
+        {
+          "label": "Anthropology 5"
+        },
+        {
+          "label": "Anthropology 6"
+        },
+        {
+          "label": "Anthropology 7"
+        },
+        {
+          "label": "Anthropology 8"
+        },
+        {
+          "label": "Communication Studies 12"
+        },
+        {
+          "label": "Communication Studies 13"
+        },
+        {
+          "label": "Communication Studies 20"
+        },
+        {
+          "label": "Early Childhood Education 20"
+        },
+        {
+          "label": "Economics 4"
+        },
+        {
+          "label": "Ethnic Studies 14"
+        },
+        {
+          "label": "Ethnic Studies 2"
+        },
+        {
+          "label": "Ethnic Studies 21"
+        },
+        {
+          "label": "Ethnic Studies 23"
+        },
+        {
+          "label": "Ethnic Studies 3"
+        },
+        {
+          "label": "Ethnic Studies 4"
+        },
+        {
+          "label": "Ethnic Studies 6"
+        },
+        {
+          "label": "History 1"
+        },
+        {
+          "label": "History 14"
+        },
+        {
+          "label": "History 25"
+        },
+        {
+          "label": "History 26"
+        },
+        {
+          "label": "History 31"
+        },
+        {
+          "label": "History 34"
+        },
+        {
+          "label": "Political Science 1"
+        },
+        {
+          "label": "Political Science 11"
+        },
+        {
+          "label": "Political Science 13"
+        },
+        {
+          "label": "Political Science 1H"
+        },
+        {
+          "label": "Political Science 20"
+        },
+        {
+          "label": "Political Science 21"
+        },
+        {
+          "label": "Political Science 22"
+        },
+        {
+          "label": "Political Science 23"
+        },
+        {
+          "label": "Political Science 5"
+        },
+        {
+          "label": "Psychology 1"
+        },
+        {
+          "label": "Psychology 1H"
+        },
+        {
+          "label": "Psychology 33"
+        },
+        {
+          "label": "Psychology 50"
+        },
+        {
+          "label": "Psychology 8"
+        },
+        {
+          "label": "Psychology 9"
+        },
+        {
+          "label": "Sociology 1"
+        },
+        {
+          "label": "Sociology 12"
+        },
+        {
+          "label": "Sociology 15"
+        },
+        {
+          "label": "Sociology 1H"
+        },
+        {
+          "label": "Sociology 2"
+        },
+        {
+          "label": "Sociology 20"
+        },
+        {
+          "label": "Sociology 3"
+        },
+        {
+          "label": "Sociology 50"
+        }
+      ],
+      "previewCount": 5,
+      "unavailableSort": "alpha_within_area",
+      "counselingMessage": "Not yet available in this planner. Please check with Counseling to confirm approved options and build your education plan."
+    },
+    "RCCD_GE_6": {
+      "choiceKey": "RCCD_GE_6",
+      "label": "Ethnic Studies (Choose 1)",
+      "available": [],
+      "unavailable": [
+        {
+          "label": "Ethnic Studies 1"
+        },
+        {
+          "label": "Ethnic Studies 14"
+        },
+        {
+          "label": "Ethnic Studies 21"
+        },
+        {
+          "label": "Ethnic Studies 23"
+        },
+        {
+          "label": "Ethnic Studies 3"
+        },
+        {
+          "label": "Ethnic Studies 7"
+        },
+        {
+          "label": "Ethnic Studies 8"
+        },
+        {
+          "label": "History 14"
+        },
+        {
+          "label": "History 15"
+        },
+        {
+          "label": "History 44"
+        },
+        {
+          "label": "Political Science 21"
+        },
+        {
+          "label": "Political Science 23"
+        }
+      ],
+      "previewCount": 5,
+      "unavailableSort": "alpha_within_area",
+      "counselingMessage": "Not yet available in this planner. Please check with Counseling to confirm approved options and build your education plan."
+    }
+  }
+}

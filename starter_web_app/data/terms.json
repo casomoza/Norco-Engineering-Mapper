@@ -1,0 +1,58 @@
+[
+  {
+    "termId": "Y1_FA",
+    "termLabel": "Fall (Year 1)",
+    "termOrder": 1,
+    "termType": "Fall",
+    "durationWeeks": 16,
+    "yearNumber": 1
+  },
+  {
+    "termId": "Y1_WI",
+    "termLabel": "Winter (Year 1)",
+    "termOrder": 2,
+    "termType": "Winter",
+    "durationWeeks": 6,
+    "yearNumber": 1
+  },
+  {
+    "termId": "Y1_SP",
+    "termLabel": "Spring (Year 1)",
+    "termOrder": 3,
+    "termType": "Spring",
+    "durationWeeks": 16,
+    "yearNumber": 1
+  },
+  {
+    "termId": "Y2_SU",
+    "termLabel": "Summer (Year 2)",
+    "termOrder": 4,
+    "termType": "Summer",
+    "durationWeeks": 6,
+    "yearNumber": 2
+  },
+  {
+    "termId": "Y2_FA",
+    "termLabel": "Fall (Year 2)",
+    "termOrder": 5,
+    "termType": "Fall",
+    "durationWeeks": 16,
+    "yearNumber": 2
+  },
+  {
+    "termId": "Y2_WI",
+    "termLabel": "Winter (Year 2)",
+    "termOrder": 6,
+    "termType": "Winter",
+    "durationWeeks": 6,
+    "yearNumber": 2
+  },
+  {
+    "termId": "Y2_SP",
+    "termLabel": "Spring (Year 2)",
+    "termOrder": 7,
+    "termType": "Spring",
+    "durationWeeks": 16,
+    "yearNumber": 2
+  }
+]
